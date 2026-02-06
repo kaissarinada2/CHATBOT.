@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interface Trinity Large Preview</title>
+    <style>
+        :root {
+            --trinity-gradient: linear-gradient(135deg, #6366f1 0%, #a855f7 100%);
+            --panel-bg: #111827;
+            --chat-bg: #0b0f1a;
+            --text: #e5e7eb;
+        }
+
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            background-color: var(--chat-bg);
+            color: var(--text);
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            height: 100vh;
+        }
+
+        #main-container {
+            width: 900px;
+            max-width: 100%;
+            display: flex;
+            flex-direction: column;
+            border-left: 1px solid #374151;
+            border-right: 1px solid #374151;
+            background: var(--panel-bg);
+        }
+
+        header {
+            padding: 20px;
+            background: rgba(0,0,0,0.2);
+            border-bottom: 1px solid #374151;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .status-badge {
+            font-size: 0.75rem;
+            padding: 4px 8px;
+            border-radius: 12px;
+            background: var(--trinity-
